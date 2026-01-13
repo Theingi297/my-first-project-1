@@ -1,6 +1,6 @@
 # MyFirst GitHub Project
 Hello! I am a student learning IT.
-## WhatI am learning
+## What I am learning
 - Git & GitHub
 - Linux basics
 - Programming fundamentals
